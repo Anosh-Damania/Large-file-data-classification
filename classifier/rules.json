@@ -1,0 +1,33 @@
+[
+  {
+    "class_name": "class_combo_persona_1",
+    "condition": {
+      "operator": "And",
+      "conditions": [
+        {
+          "operator": "GreaterThan",
+          "col": "account_balance",
+          "val": 5000.0
+        },
+        {
+          "operator": "GreaterThan",
+          "col": "credit_score",
+          "val": 500.0
+        },
+        {
+          "operator": "Equals",
+          "col": "is_active",
+          "val": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "class_name": "high_feature_42",
+    "condition": {
+      "operator": "GreaterThan",
+      "col": "feature_42",
+      "val": 95.0
+    }
+  }
+]
